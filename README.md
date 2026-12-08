@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=28&pause=1200&color=7AA2F7&center=true&vCenter=true&width=600&lines=Adli+Sejati;Informatics+Engineering+Student;Systems+%26+Machine+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=%3E+Adli+Sejati;%3E+Informatics+Engineering+%40+UB;%3E+Systems%2C+ML+%26+Web+Tools" alt="Typing SVG" />
 
   <p>
     <a href="https://linkedin.com/in/adlisejati">
@@ -13,28 +13,27 @@
 
 ---
 
-### About
-Undergraduate Informatics Engineering student focused on understanding how systems work under the hood and turning data into working software. Currently spending time on **Machine Learning**, **C/Java architectures**, and building clean web applications.
-
 ### Selected Work
-| Area | What I'm Working On |
-| :--- | :--- |
-| **Operating Systems** | Thread synchronization, concurrency, and mutex handling in **C**. |
-| **Machine Learning** | Data pipelines and predictive modeling using **Python** (`scikit-learn`, `pandas`). |
-| **INTRIVIA 2025** | Led the data structure design and core logic architecture. |
-| **Web Projects** | Building lightweight, responsive web apps *(ganti dengan link repo / live demo kamu)*. |
+* **[Daily Workspace](https://adlisejati.github.io/iseng-aja/)** — Offline-first personal productivity web app with Kanban boards, focus mode, and local persistence.
+* **INTRIVIA 2025** — Designed the core data structures and application logic.
+* **Operating Systems** — Thread synchronization and mutex handling experiments in **C**.
+* **Machine Learning** — Data pipelines and predictive modeling using **Python** (`pandas`, `scikit-learn`).
 
 ### Tech Stack
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,c,py,js,html,css,mysql,linux,git,vscode,figma,latex&perline=6" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,c,py,js,html,css,mysql,git,linux,figma,vscode&theme=dark" alt="Tech Stack" />
 </p>
 
-### GitHub Stats
+### Activity
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=adli_sejati&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adli_sejati&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=adlisejati&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adlisejati&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adli_sejati&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adlisejati&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,100:7AA2F7&height=90&section=footer" alt="Footer" />
 </p>
