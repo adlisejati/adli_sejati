@@ -1,56 +1,40 @@
-# adli_sejati
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&pause=1000&color=00D1FF&center=true&vCenter=true&width=700&lines=ADLI+SEJATI;Informatics+Engineering+Student;Data+Science+Enthusiast;Building+Scalable+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=28&pause=1200&color=7AA2F7&center=true&vCenter=true&width=600&lines=Adli+Sejati;Informatics+Engineering+Student;Systems+%26+Machine+Learning" alt="Typing SVG" />
 
-  <p align="center">
-    <a href="https://linkedin.com/in/adlisejati"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    <a href="mailto:adlisejati26@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <p>
+    <a href="https://linkedin.com/in/adlisejati">
+      <img src="https://img.shields.io/badge/LinkedIn-1A1B27?style=flat-square&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn" />
+    </a>
+    <a href="mailto:adlisejati26@gmail.com">
+      <img src="https://img.shields.io/badge/Email-1A1B27?style=flat-square&logo=gmail&logoColor=F7768E" alt="Email" />
+    </a>
   </p>
 </div>
 
 ---
 
-### ⚡ Quick System Overview
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🚀 Main Missions</h4>
-      <ul>
-        <li><b>Academic:</b> Pursuing <b>Informatics Engineering</b> degree.</li>
-        <li><b>Current:</b> Exploring <b>Machine Learning</b> & Deep Learning.</li>
-        <li><b>Daily Driver:</b> Optimizing <b>C/C++</b> memory & <b>Java</b> architectures.</li>
-        <li><b>Focus:</b> Clean Code & Data-Driven Decision Making.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🛠️ Primary Stack</h4>
-      <img src="https://skillicons.dev/icons?i=java,c,py,linux,git,mysql,vscode,latex" />
-    </td>
-  </tr>
-</table>
+### About
+Undergraduate Informatics Engineering student focused on understanding how systems work under the hood and turning data into working software. Currently spending time on **Machine Learning**, **C/Java architectures**, and building clean web applications.
 
----
+### Selected Work
+| Area | What I'm Working On |
+| :--- | :--- |
+| **Operating Systems** | Thread synchronization, concurrency, and mutex handling in **C**. |
+| **Machine Learning** | Data pipelines and predictive modeling using **Python** (`scikit-learn`, `pandas`). |
+| **INTRIVIA 2025** | Led the data structure design and core logic architecture. |
+| **Web Projects** | Building lightweight, responsive web apps *(ganti dengan link repo / live demo kamu)*. |
 
-### 🧠 Technical Laboratory
-* **[Operating Systems]** Mastered thread synchronization and mutex handling in **C**.
-* **[Machine Learning]** Developing predictive models using **Python** (Scikit-learn/Pandas).
-* **[Project INTRIVIA]** Leading the data structure design for **INTRIVIA 2025**.
-* **[Informatics]** Applied core computer science principles to solve real-world problems.
+### Tech Stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,c,py,js,html,css,mysql,linux,git,vscode,figma,latex&perline=6" alt="Tech Stack" />
+</p>
 
----
-
-### 📊 Performance Metrics
+### GitHub Stats
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=adli_sejati&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adli_sejati&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=adli_sejati&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adli_sejati&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adli_sejati&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00D1FF&height=100&section=footer" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adli_sejati&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
